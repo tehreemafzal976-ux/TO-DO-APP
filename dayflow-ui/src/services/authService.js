@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://to-do-app-production-4c3a.up.railway.app/";
+const API_BASE_URL = "https://to-do-app-production-4c3a.up.railway.app/api";
 
 const STORAGE_KEY = "todo-list-user";
 
